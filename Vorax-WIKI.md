@@ -1,1 +1,0 @@
-Welcome to the Vorax wiki! You are in the right place if you want to know more about Vorax.
