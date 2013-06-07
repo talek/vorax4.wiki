@@ -1,1 +1,1 @@
-Test!
+Welcome to Vorax WIKI!
