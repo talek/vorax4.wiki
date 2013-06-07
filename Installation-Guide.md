@@ -1,4 +1,4 @@
-VoraX follows the standard procedure of installing a Vim plugin: uncompress the vorax archive into $HOME/.vim if you are on a *NIX platform or into $HOME/vimfiles if you are on Windows. If you want VoraX to be available for all users then you may consider installing VoraX in your Vim HOME location. 
+VoraX follows the standard procedure of installing a Vim plugin: uncompress the vorax archive into $HOME/.vim if you are on a *NIX platform or into $HOME/vimfiles if you are on Windows. If you want VoraX to be available for all users then you may consider installing VoraX in your Vim installation folder. 
 
 You may also use Pathogen, vim-addon-manager, Vundle or other similar addons management plugins if you want. It's completely up to you!
 
