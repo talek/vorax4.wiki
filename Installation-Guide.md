@@ -67,7 +67,7 @@ hg clone https://vim.googlecode.com/hg/ vim
 
 * install [Ruby Development Kit](http://rubyinstaller.org/downloads/). Check the installation instructions [here](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit).
 
-* compile Vim (GUI version). Assume that DevKit was installed in C:\Devkit.
+* compile Vim (GUI version). Assume that DevKit was installed in C:\Devkit and Ruby1.9.3 in C:\Ruby193.
 
 ```
 cd C:\Temp\vim\src
