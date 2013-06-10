@@ -17,8 +17,14 @@ VIM was compiled, you may run the following command: ```:ruby puts RUBY_VERSION`
 
 **Note**: _Vorax4 is not compatible with its older brother Vorax3, so don't expect those two to work together._
 
-### ArchLinux Notes
+### Linux Notes
 
 ### Windows Notes
 
 ### MAC OS Notes
+
+For the moment, Vorax doesn't work with MacVim due the fact that it sees only system's Ruby 1.8.7. However, there's always the option of installing a plain vim using:
+
+```brew install vim```
+
+**Note**: _thanks to [Pavel Popov](https://github.com/schmooser) for the above remarks on MAC OS._
