@@ -19,6 +19,37 @@ VIM was compiled, you may run the following command: ```:ruby puts RUBY_VERSION`
 
 ### Linux Notes
 
+Sometimes you need to compile Vim yourself in order to have the right Ruby support embedded into the editor. You may opt for the instructions below:
+
+* get the last Vim sources (you need the Mercurial package):
+
+```
+cd /tmp
+hg clone https://vim.googlecode.com/hg/ vim
+```
+
+* get Ruby 1.9.3 or Ruby 2.0. Usually I use [rvm](https://rvm.io/). Check their site how to install it. Then simply choose the ruby version you'd like to use:
+
+```
+rvm use ruby-1.9.3-p194
+```
+
+* compile Vim with ruby support:
+
+```
+cd /tmp/vim/src
+./configure --enable-rubyinterp --with-features=huge
+make
+```
+
+Optionally (but recommended), you may provide the ``--prefix`` argument in order to install Vim in your own location.
+
+* install Vim:
+
+```
+make install
+```
+
 ### Windows Notes
 
 ### MAC OS Notes
