@@ -52,6 +52,31 @@ make install
 
 ### Windows Notes
 
+If your Vim was not compiled with ruby support than you should compile it yourself. Below are the needed steps:
+
+* download and install the official [Vim 7.3 for Windows](ftp://ftp.vim.org/pub/vim/pc/gvim73_46.exe)
+
+* get last Vim sources (you'll need [Mercurial](http://mercurial.selenic.com/wiki/Download))
+
+```
+cd C:\Temp
+hg clone https://vim.googlecode.com/hg/ vim 
+```
+
+* install [Ruby](http://rubyinstaller.org/). It's better to use a destination folder without blanks (e.g. C:/Ruby193).
+
+* install [Ruby Development Kit](http://rubyinstaller.org/downloads/). Check the installation instructions [here](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit).
+
+* compile Vim (GUI version). Assume that DevKit was installed in C:\Devkit.
+
+```
+cd C:\Temp\vim\src
+c:\Devkit\devkitvars.bat
+make -f Make_ming.mak gvim.exe RUBY="C:/Ruby193" RUBY_VER=19 RUBY_VER_LONG=1.9.1 DYNAMIC_RUBY=yes FEATURES=HUGE
+```
+
+* copy/overwrite ```gvim.exe``` to the folder were the Vim is installed. It's also a good idea to bring the last version of the runtime files (C:\Temp\Vim\runtime).
+
 ### MAC OS Notes
 
 For the moment, Vorax doesn't work with MacVim due the fact that it sees only system's Ruby 1.8.7. However, there's always the option of installing a plain vim using:
