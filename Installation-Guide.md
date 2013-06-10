@@ -1,6 +1,6 @@
 VoraX follows the standard procedure of installing a Vim plugin: uncompress the vorax archive into $HOME/.vim if you are on a *NIX platform or into $HOME/vimfiles if you are on Windows. If you want VoraX to be available for all users then you may consider installing VoraX in your Vim installation folder. 
 
-You may also use Pathogen, vim-addon-manager, Vundle or other similar addons management plugins if you want. It's completely up to you!
+You may also use [Pathogen](https://github.com/tpope/vim-pathogen), [vim-addon-manager](https://github.com/MarcWeber/vim-addon-manager), [Vundle](https://github.com/gmarik/vundle) or other similar addons management plugins if you want. It's completely up to you!
 
 However, you need to take care of some dependencies VoraX relies on:
 
@@ -15,7 +15,7 @@ VIM was compiled, you may run the following command: ```:ruby puts RUBY_VERSION`
 
 5. A working Oracle client with SqlPLUS, which has to be available in the environment $PATH variable. An instant client with SqlPLUS should be just fine.
 
-**Note**: _Vorax4 is not compatible with its older brother Vorax3, so don't expect those two to work together._
+**Note**: _Vorax4 is not compatible with its older brother [Vorax3](https://github.com/talek/vorax), so don't expect those two to work together._
 
 ### Linux Notes
 
