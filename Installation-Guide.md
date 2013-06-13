@@ -23,20 +23,20 @@ Sometimes you need to compile Vim yourself in order to have the right Ruby suppo
 
 * get the last Vim sources (you need the Mercurial package):
 
-```
+```text
 cd /tmp
 hg clone https://vim.googlecode.com/hg/ vim
 ```
 
 * get Ruby 1.9.3 or Ruby 2.0. Usually I use [rvm](https://rvm.io/). Check their site how to install it. Then simply choose the ruby version you'd like to use:
 
-```
+```text
 rvm use ruby-1.9.3-p194
 ```
 
 * compile Vim with ruby support:
 
-```
+```text
 cd /tmp/vim/src
 ./configure --enable-rubyinterp --with-features=huge
 make
@@ -46,7 +46,7 @@ Optionally (but recommended), you may provide the ``--prefix`` argument in order
 
 * install Vim:
 
-```
+```text
 make install
 ```
 
@@ -58,7 +58,7 @@ If your Vim was not compiled with ruby support than you should compile it yourse
 
 * get last Vim sources (you'll need [Mercurial](http://mercurial.selenic.com/wiki/Download))
 
-```
+```text
 cd C:\Temp
 hg clone https://vim.googlecode.com/hg/ vim 
 ```
@@ -69,7 +69,7 @@ hg clone https://vim.googlecode.com/hg/ vim
 
 * compile Vim (GUI version). Assume that DevKit was installed in C:\Devkit and Ruby1.9.3 in C:\Ruby193.
 
-```
+```text
 cd C:\Temp\vim\src
 c:\Devkit\devkitvars.bat
 make -f Make_ming.mak gvim.exe RUBY="C:/Ruby193" RUBY_VER=19 RUBY_VER_LONG=1.9.1 DYNAMIC_RUBY=yes FEATURES=HUGE
@@ -81,6 +81,8 @@ make -f Make_ming.mak gvim.exe RUBY="C:/Ruby193" RUBY_VER=19 RUBY_VER_LONG=1.9.1
 
 For the moment, Vorax doesn't work with MacVim due to the fact that it sees only system's Ruby 1.8.7. However, there's always the option of installing a plain vim using:
 
-```brew install vim```
+```text
+brew install vim
+```
 
 **Note**: _thanks to [Pavel Popov](https://github.com/schmooser) for the above remarks on MAC OS._
