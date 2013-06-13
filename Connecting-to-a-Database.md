@@ -10,7 +10,7 @@ For example, you may use:
 
 If you don't provide the password or the database you want to connect to, Vorax will ask for the missing information.
 
-In Vorax4 you can also define a ```VORAXAfterConnect()``` hook. This is a function which is usually defined in your .vimrc and it is called right after a ```:VORAXConnect``` command was invoked. In this function you may embed logic relevant for various connection profiles. For example, if you want to display a confirmation message for every connection which is made using an ADMIN user, you may use the following hook:
+In Vorax4 you can also define the ```VORAXBeforeConnect()``` and ```VORAXAfterConnect()``` hooks. These are just functions which are usually defined in your .vimrc and they are called right before/after a ```:VORAXConnect``` command was invoked. In these functions you may embed logic relevant for various connection profiles. For example, if you want to display a confirmation message for every connection which is made using an ADMIN user, you may use the following hook:
 
 ```
 function! VORAXAfterConnect(user, db, role)
@@ -19,3 +19,15 @@ function! VORAXAfterConnect(user, db, role)
 	endif
 endfunction
 ``` 
+
+Here, we used the VORAXAfterConnect hook because it is invoked only if the connection succeeds. 
+
+However, there are cases when we need to do something just before connecting. For example, one might want to CD to a specific folder before connecting to a database. Why before and not after? Well, because if we CD before, the SqlPlus buddy process will be started from that directory, so you'll have easy access to the SQL files from that directory. Niceee, isn't it?
+
+Pay attention to the following differences between the BEFORE and AFTER hooks:
+* in the BEFORE hook, the "user", "db" and "role" arguments are computed from the provided connection string.
+* in the AFTER hook, the "user", "db" and "role" arguments are computed after the connection is made and they are provided by the SqlPlus session itself.
+* if you are using OS authentication (e.g. / as sysdba) the "user" and the "db" arguments within the BEFORE hook will be empty. However, they will be accessible into the "AFTER" hook.
+* the BEFORE hook is always executed, the AFTER hook just for successful connections.
+
+Another interesting thing you'll notice is that Vorax status-line will display the USER@DB info in a different color, taking into consideration the type of connection: regular or as SYSDBA. Usually, the SYSDBA connections are shown in red. Of course, this may be changed if one choose to implement it's own Vorax status-line, via ```g:vorax_output_window_statusline```.
