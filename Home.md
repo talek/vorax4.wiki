@@ -4,4 +4,5 @@ Welcome to Vorax WIKI!
 * [Installation Guide](https://github.com/talek/vorax4-beta/wiki/Installation-Guide)
 * [Connecting to a Database](https://github.com/talek/vorax4-beta/wiki/Connecting-to-a-Database)
 * [Executing Statements](https://github.com/talek/vorax4-beta/wiki/Executing-Statements)
+* [The Output Window](https://github.com/talek/vorax4-beta/wiki/The-Output-Window)
 * [Edit Database Objects](https://github.com/talek/vorax4-beta/wiki/Edit-Database-Objects)
