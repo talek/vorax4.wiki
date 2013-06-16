@@ -6,7 +6,7 @@ Vorax has a built-in output window. This is a special VIM buffer where the resul
 * ``g:vorax_output_window_sticky_cursor``: whenever or not to keep the cursor in the output window after a statement is executed. By default is "0", which means the cursor will be placed into the originating buffer from where the statement was executed.
 * ``g:vorax_output_window_hl_error``: the highlight group to be used for highlighting errors within the output window (usually, everything like ORA-*, SP-*)
 * ``g:vorax_output_abort_key``: the key mapping for cancelling a running statement. By default is ``<Esc>``.
-* ``g_vorax_output_window_default_funnel``: this defines the default layout for the spit output (details below, keep reading).
+* ``g:vorax_output_window_default_funnel``: this defines the default layout for the spit output (details below, keep reading).
 
 The output window display may be toggled using:
 
