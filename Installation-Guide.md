@@ -79,10 +79,8 @@ make -f Make_ming.mak gvim.exe RUBY="C:/Ruby193" RUBY_VER=19 RUBY_VER_LONG=1.9.1
 
 ### MAC OS Notes
 
-For the moment, Vorax doesn't work with MacVim due to the fact that it sees only system's Ruby 1.8.7. However, there's always the option of installing a plain vim using:
+By default, MacVim is compiled with Ruby 1.8.7 support therefore Vorax cannot work with this old Ruby. However, there's always the option of manually compiling MacVim from sources. Please note that when installing MacVim with ``brew`` it compiles by default with system ruby, which is 1.8, and doesn't see rvm's ruby. This is a known issue, see [rvm's site](https://rvm.io/integration/vim).
 
-```text
-brew install vim
-```
+The detailed building guide may be found [here](https://github.com/b4winckler/macvim/wiki/Building).
 
 **Note**: _thanks to [Pavel Popov](https://github.com/schmooser) for the above remarks on MAC OS._
