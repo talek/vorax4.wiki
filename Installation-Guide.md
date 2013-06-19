@@ -83,4 +83,6 @@ By default, MacVim is compiled with Ruby 1.8.7 support therefore Vorax cannot wo
 
 The detailed building guide may be found [here](https://github.com/b4winckler/macvim/wiki/Building).
 
+You may find additional details about installing and working with Vorax on a MacOS environment on this nice [blog post](http://iseetheline.ru/vorax/).
+
 **Note**: _thanks to [Pavel Popov](https://github.com/schmooser) for the above remarks on MAC OS._
