@@ -6,3 +6,4 @@ Welcome to Vorax WIKI!
 * [Executing Statements](https://github.com/talek/vorax4-beta/wiki/Executing-Statements)
 * [The Output Window](https://github.com/talek/vorax4-beta/wiki/The-Output-Window)
 * [Edit Database Objects](https://github.com/talek/vorax4-beta/wiki/Edit-Database-Objects)
+* [Describing Database Objects](https://github.com/talek/vorax4-beta/wiki/Describing-Database-Objects)
