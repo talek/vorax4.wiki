@@ -1,4 +1,4 @@
-The most common way to execute a statement is from an SQL buffer. The default key for running statements in Vorax is ``<Leader>e``. 
+The most common way to execute a statement is from an SQL buffer. The default key for running statements in Vorax is ``<Leader>e``. "e" stands for Execute.
 
 Let's suppose you have the following commands loaded into an SQL buffer:
 
@@ -25,6 +25,8 @@ In addition, you may use:
 ```
 
 This last method may prove to be convenient when you don't want to open a SQL buffer.
+
+If the statement to be executed contains substitution variables then you will be requested to enter the values for them. As soon as the "prompt" message is displayed into the output window, you have to press ``<Enter>`` to let Vorax know that a substitution variable value needs to be provided. This happens into a special input field, at the bottom of the Vim window.
 
 If the running command is taking too long to complete you may cancel it using the default ``<Esc>`` mapping. How the statement is cancelled is depending on the OS under which Vorax is running:
   
