@@ -17,6 +17,14 @@ VIM was compiled, you may run the following command: ```:ruby puts RUBY_VERSION`
 
 **Note**: _Vorax4 is not compatible with its older brother [Vorax3](https://github.com/talek/vorax), so don't expect those two to work together._
 
+### Encoding Considerations
+
+Vorax expects to talk to the target database using Unicode, one reason being related to a lot of ruby logic which expects this encoding. So, it is very important to take care of the following settings:
+* NLS_LANG environment variable: it should be defined as ``<lanugage>_<territory>.AL32UTF8``. For example, ``AMERICAN_AMERICA.AL32UTF8`` may be a good choice for English users.
+* your Vim must be prepared to use Unicode. Be sure you have the following setting in your .vimrc: ``set encoding=utf-8``
+* of course, the font you use should be Unicode aware and must have the right glyphs defined
+* if you use the console Vim version, other encoding considerations specific to your terminal might be involved as well
+
 ### Linux Notes
 
 Sometimes you need to compile Vim yourself in order to have the right Ruby support embedded into the editor. You may opt for the instructions below:
