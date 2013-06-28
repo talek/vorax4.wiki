@@ -10,4 +10,4 @@ Taking into consideration the above use cases, Vorax implements the two approach
 
 "X" stands for "eXplain".
 
-You may further adjust the real execution plan obtained via DBMS_XPLAN by providing your own format, specified into the ``g:vorax_xplan_format`` variable. Its value should match a valid value of the "format" argument of the DBMS_XPLAN.DISPLAY_CURSOR function.
+You may further adjust the real execution plan obtained via DBMS_XPLAN by providing your own format, specified into the ``g:vorax_xplan_format`` variable. Its value should match a valid value of the "format" argument of the DBMS_XPLAN.DISPLAY_CURSOR function. The default value is ``ALLSTATS LAST``.
