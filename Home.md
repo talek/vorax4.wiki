@@ -8,3 +8,4 @@ Welcome to Vorax WIKI!
 * [Edit Database Objects](https://github.com/talek/vorax4-beta/wiki/Edit-Database-Objects)
 * [Describing Database Objects](https://github.com/talek/vorax4-beta/wiki/Describing-Database-Objects)
 * [Working with Explain Plans](https://github.com/talek/vorax4-beta/wiki/Working-with-Explain-Plans)
+* [PLSQL Compiling](https://github.com/talek/vorax4-beta/wiki/PLSQL-Compiling)
