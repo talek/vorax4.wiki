@@ -71,7 +71,7 @@ cd C:\Temp
 hg clone https://vim.googlecode.com/hg/ vim 
 ```
 
-* install [Ruby](http://rubyinstaller.org/). It's better to use a destination folder without blanks (e.g. C:/Ruby193). Also, check the "Add Ruby executables to your PATH" option.
+* install [Ruby](http://rubyinstaller.org/) 32bit. It's better to use a destination folder without blanks (e.g. C:/Ruby193). Also, check the "Add Ruby executables to your PATH" option.
 
 * install [Ruby Development Kit](http://rubyinstaller.org/downloads/). Check the installation instructions [here](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit).
 
