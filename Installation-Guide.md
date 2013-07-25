@@ -83,6 +83,11 @@ c:\Devkit\devkitvars.bat
 make -f Make_ming.mak gvim.exe RUBY="C:/Ruby193" RUBY_VER=19 RUBY_VER_LONG=1.9.1 DYNAMIC_RUBY=yes FEATURES=HUGE
 ```
 
+If Ruby 2.0 is used then the compilation command is:
+```text
+make -f Make_ming.mak gvim.exe RUBY="C:/Ruby200" RUBY_VER=20 RUBY_VER_LONG=2.0.0 DYNAMIC_RUBY=yes FEATURES=HUGE
+```
+
 * copy/overwrite ```gvim.exe``` to the folder were the Vim is installed. It's also a good idea to bring the last version of the runtime files (C:\Temp\Vim\runtime).
 
 ### MAC OS Notes
