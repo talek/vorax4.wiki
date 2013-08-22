@@ -9,3 +9,4 @@ Welcome to Vorax WIKI!
 * [Describing Database Objects](https://github.com/talek/vorax4-beta/wiki/Describing-Database-Objects)
 * [Working with Explain Plans](https://github.com/talek/vorax4-beta/wiki/Working-with-Explain-Plans)
 * [PLSQL Compiling](https://github.com/talek/vorax4-beta/wiki/PLSQL-Compiling)
+* [Connection Profiles](https://github.com/talek/vorax4-beta/wiki/Connection-Profiles)
