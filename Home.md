@@ -10,3 +10,4 @@ Welcome to Vorax WIKI!
 * [Working with Explain Plans](https://github.com/talek/vorax4-beta/wiki/Working-with-Explain-Plans)
 * [PLSQL Compiling](https://github.com/talek/vorax4-beta/wiki/PLSQL-Compiling)
 * [Connection Profiles](https://github.com/talek/vorax4-beta/wiki/Connection-Profiles)
+* [Database Explorer](https://github.com/talek/vorax4-beta/wiki/Database-Explorer)
