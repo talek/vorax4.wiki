@@ -18,6 +18,8 @@ You have the following options to run each of the above statements:
 
 **Note**: _The default mapping, of course, is configurable._
 
+If you need to quickly run some queries, you may also use the "Scratch" SQL buffer Vorax provides. The keymap is ``<Leader>ss`` which stands for "Sql Scratch". When you finish, it's up to you if you save this buffer or not, but if you do, it is saved by default in ``g:vorax_homedir`` folder. You may open as many SQL scratch buffers as you want.
+
 In addition, you may use:
 
 ```vim
