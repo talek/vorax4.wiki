@@ -3,8 +3,10 @@ Every decent Oracle IDE has a database explorer which may be used to navigate th
 The following key mappings are relevant in the context of the database explorer:
 * ``<Leader>ve`` - Toggle the explorer window. ``ve`` stands for "Vorax Explorer".
 * ``m`` - Invokes the contextual menu for an explorer node.
-* ``o`` or ``ENTER`` - Edit the object definition.
+* ``o`` or ``ENTER`` - Edit the object definition or expand/collapse a category 
 * ``R`` - Refresh the database explorer.
+* ``<Leader>d`` - describe the selected database object
+* ``<Leader>D`` - verbose describe the selected table
 
 The database explorer may be configured using the following global variables:
 * ``g:vorax_dbexplorer_force_edit``: whenever or not to get the object definition directly from the database or, if a local file matching the object name exists, to open that file instead (default value). Please [see](https://github.com/talek/vorax4-beta/wiki/Edit-Database-Objects) ``VORAXEdit`` vs. ``VORAXEdit!``.
