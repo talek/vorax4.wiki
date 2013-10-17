@@ -4,7 +4,7 @@ One of the best things of Oracle is its extensive documentation. When you're in 
 
 In order to bring more speed and efficiency, Vorax provides an easy way to look-up for something within your offline HTML documentation. 
 
-First of all, you need to download the documentation package from the Oracle web page. Currently these documentation packs can be downloaded [here](http://www.oracle.com/technetwork/database/enterprise-edition/documentation/index.html), but pay attention that Oracle is not very consistent with these links and it may happen to change them without any notice. However, usually it is a big archive with all the documentation for a particular version. You'll also need to have a valid OTN account in order to have permission to download it. 
+First of all, you need to download the documentation package from the Oracle web page. Currently these documentation packs can be downloaded [here](http://www.oracle.com/technetwork/database/enterprise-edition/documentation/index.html), but pay attention that Oracle is not very consistent with these links and it may happen to change them without any notice. However, usually it is a big archive with all the documentation for a particular version. You may also need to have a valid OTN account in order to have permission to download it. 
 
 As soon as you have the archive, unzip it somewhere on your disk. Then all these HTML files must be indexed using the following command:
 
