@@ -11,3 +11,4 @@ Welcome to Vorax WIKI!
 * [PLSQL Compiling](https://github.com/talek/vorax4-beta/wiki/PLSQL-Compiling)
 * [Connection Profiles](https://github.com/talek/vorax4-beta/wiki/Connection-Profiles)
 * [Database Explorer](https://github.com/talek/vorax4-beta/wiki/Database-Explorer)
+* [Oracle Documentation](https://github.com/talek/vorax4-beta/wiki/Oracle-Documentation)
