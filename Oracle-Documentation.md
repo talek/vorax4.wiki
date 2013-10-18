@@ -37,6 +37,8 @@ The result of your search is displayed in a special window along with the contai
 * opening the documentation for a found item using ``Enter`` or ``o``. 
 * closing the window using ``q``.
 
+The maximum number of search results is configurable via the ``g:vorax_oradoc_max_results`` variable. By default it's 30.
+
 You may control the layout of the Oracle documentation window with the following variables:
 * ``g:vorax_oradoc_win_style``: can be ``horizontal`` or ``vertical``
 * ``g:vorax_oradoc_win_side``: if the window style was defined as "horizontal" then the valid values are ``top`` or ``bottom``. If the window style is "vertical", then you may choose between ``right`` or ``left``
