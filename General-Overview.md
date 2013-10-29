@@ -21,8 +21,6 @@ Below are some of the features Vorax is endowed with:
 * Pretty print output. You may switch to a vertical columns layout or to a compressed format. In a compressed layout all columns width are re-sized according to the length of the contained data.
 * Support for editing and compiling PL/SQL modules like packages, types, procedures and functions.
 * Convenient key mappings for: describe object under cursor, execute current statement, etc.
-
-The following are coming, so stay tuned:
 * A database objects browser. You may browse tables, views, packages and so on. The options available for every type of object may be extended through custom plugins;
 * Connection profiles. VoraX allows to store various connection strings, including the corresponding passwords. All these passwords are protected using a master password.
 * Built-in HTML Oracle documentation search.
