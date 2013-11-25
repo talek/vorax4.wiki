@@ -7,6 +7,7 @@ Vorax has a built-in output window. This is a special VIM buffer where the resul
 * ``g:vorax_output_window_hl_error``: the highlight group to be used for highlighting errors within the output window (usually, everything like ORA-*, SP-*)
 * ``g:vorax_output_abort_key``: the key mapping for cancelling a running statement. By default is ``<Esc>``.
 * ``g:vorax_output_window_default_funnel``: this defines the default layout for the spit output (details below, keep reading).
+* ``g:vorax_output_full_heading``: whenever or not to display the full column name in the output query heading.
 
 The output window display may be toggled using:
 
@@ -23,6 +24,16 @@ You can also toggle the append mode for the output window using:
 ```
 
 or using the default local mapping ``<Leader>a``.
+
+One of the most annoying things in SqlPlus is the column heading truncation, when the maximum column size is lesser than the length of the column name. Usually, you have to come up with a bunch of ``COLUMN FORMAT`` commands, but this is boring and, in case of many columns, it's not funny at all.
+To toggle the full column name display you may use:
+
+```vim
+:VORAXOutputToggleFullHeading
+```
+
+or you may use the default local mapping ``<Leader>h``.
+This works just for those queries interactively executed from an SQL buffer. It doesn't work for statements which are run from SQL scripts. For example: ``select * from dual`` executed directly from a SQL buffer (e.g SQL scratch) will display the full "DUMMY" column heading. However, if the statement is in the ``test.sql`` file and this file is executed, the full heading feature won't work. That's because Vorax doesn't parse the external SQL file.
 
 The output spit by various commands may be funneled through some predefined formatters which prove to be handy quite often. These formatters are:
 
