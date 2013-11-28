@@ -36,7 +36,7 @@ cd /tmp
 hg clone https://vim.googlecode.com/hg/ vim
 ```
 
-* get Ruby 1.9.3 or Ruby 2.0. Usually I use [rvm](https://rvm.io/). Check their site how to install it. Then simply choose the ruby version you'd like to use:
+* get Ruby 1.9.3 or Ruby 2.0. Usually I use [rvm](https://rvm.io/). Check their site to see how to install it. Then simply choose the ruby version you'd like to use:
 
 ```text
 rvm use ruby-1.9.3-p194
