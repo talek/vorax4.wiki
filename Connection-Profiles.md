@@ -17,3 +17,28 @@ You may navigate through the hierarchical structure of the connection profiles u
 The look of the connection profiles window is controlled by the following Vorax global variables:
   - ``g:vorax_cmanager_side``: where to display the connection profile window, ``right`` or ``left``
   - ``g:vorax_cmanager_size``: the width of the connection profile window
+
+The contextual menu can also be extended using custom plugins. A plugin is just a vim script which must reside in vorax/plugin/cmanager folder. It has a very simple interface:
+
+```vim
+let s:plugin = {
+  \ 'text': 'my test plugin',
+  \ 'shortcut' : 't'}
+
+function! s:plugin.Callback(descriptor)
+  " do stuff here
+endfunction
+
+function! s:plugin.IsEnabled(descriptor)
+  " decide if the plugin should be activated for the current item
+endfunction
+
+call vorax#cmanager#RegisterPluginItem(s:plugin)
+```
+
+It's the same interface used to extend the [Database Explorer](https://github.com/talek/vorax4/wiki/Database-Explorer). What is different is the ``descriptor`` dictionary used to invoke the plugin. In case of a CManager plugin, the descriptor has the following attributes:
+* ``root``: 1 if the plugin is invoked for the root node of the connections tree, 0 otherwise
+* ``category``: the category of the connection profile
+* ``profile``: the profile, as it is shown in the connections tree
+
+You may have a look into your vorax/plugin/cmanager folder to see some examples of the already implemented plugins.
