@@ -15,6 +15,8 @@ VIM was compiled, you may run the following command: ```:ruby puts RUBY_VERSION`
 
 5. A working Oracle client with SqlPLUS, which has to be available in the environment $PATH variable. An instant client with SqlPLUS should be just fine.
 
+6. Ensure you have ``filetype plugin on`` set in your .vimrc file.
+
 **Note**: _Vorax4 is not compatible with its older brother [Vorax3](https://github.com/talek/vorax3-obsolete), so don't expect those two to work together._
 
 ### Encoding Considerations
