@@ -64,7 +64,7 @@ make install
 
 If your Vim was not compiled with ruby support than you should compile it yourself. Below are the needed steps:
 
-* download and install the official [Vim 7.3 for Windows](ftp://ftp.vim.org/pub/vim/pc/gvim73_46.exe)
+* download and install the last official [Vim](http://www.vim.org) for Windows
 
 * get last Vim sources (you'll need [Mercurial](http://mercurial.selenic.com/wiki/Download))
 
