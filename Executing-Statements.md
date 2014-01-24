@@ -15,6 +15,7 @@ You have the following options to run each of the above statements:
 
 * move the cursor on the statement you want to execute and press ``<Leader>e``. Vorax will try to automatically figure out what is the statement under cursor, regardless it's an SQL command, a PLSQL statement or a SQLPLUS command.
 * visual select the statement(s) to be executed and run the selection with the same ``<Leader>e`` mapping.
+* if you want to execute the entire SQL buffer you may also use the ``VORAXExecBuffer`` command or the ``<Leader>be`` key mapping. ``be`` stands for Buffer Exec.
 
 **Note**: _The default mapping, of course, is configurable._
 
