@@ -11,3 +11,12 @@ The type of Vim buffer into which the definition is loaded is different accordin
 The most important thing you need to take care when using this command is that, when a file with the same name which Vorax would use to open a database object definition DOES exist in the current directory, then the local file is loaded instead of the actual database definition. This is not a bug, but a feature. Usually, if you use a source repository system then you should always rely on the file from the repository and not on the definition from the database. Of course, there are times when you want to get the definition from the database, in which case you have to use the ``VORAXEdit!`` command. Did you notice the trailing "!"? If you use the "bang!" version of ``VORAXEdit``, then the definition form the database will always overwrite any local file which might exist in the current folder. In both situations, with "!" and without, ``VORAXEdit`` will display a warning when a local file with the same name exists. 
 
 If you want to get rid of the warning messages you may simply disable them using ``g:vorax_edit_warning``.
+
+If you want to create a new database object, you may use ``:VORAXNew <type> <name>`` command. The ``<type>`` is the database object type and the ``<name>`` is the name of the object. The name is optional and if it's not provided you'll be asked to. This command will open a new Vim buffer having the name of the database object to be created and the file extension corresponding to ``g:vorax_plsql_associations`` or ``g:vorax_sql_associations``. As soon as this buffer is opened, a user defined function can be invoked, of course, if there's any defined. The signature of this function must be:
+
+```vim
+function VORAXAfterNewDbObject(type, object)
+  
+endfunction
+```
+You may use this hook in your ``.vimrc`` file to expand your custom templates or do anything you consider useful for this particular scenario.
