@@ -12,7 +12,7 @@ The most important thing you need to take care when using this command is that, 
 
 If you want to get rid of the warning messages you may simply disable them using ``g:vorax_edit_warning``.
 
-If you want to create a new database object, you may use ``:VORAXNew <type> <name>`` command. The ``<type>`` is the database object type and the ``<name>`` is the name of the object. The name is optional and if it's not provided you'll be asked to. This command will open a new Vim buffer having the name of the database object to be created and the file extension corresponding to ``g:vorax_plsql_associations`` or ``g:vorax_sql_associations``. As soon as this buffer is opened, a user defined function can be invoked, of course, if there's any defined. The signature of this function must be:
+In case you want to create a new database object, you may use ``:VORAXNew <type> <name>`` command. The ``<type>`` is the database object type and the ``<name>`` is the name of the object. The name is optional and if it's not provided you'll be asked to. This command will open a new Vim buffer having the name of the database object to be created and the file extension corresponding to ``g:vorax_plsql_associations`` or ``g:vorax_sql_associations``. As soon as this buffer is opened, a user defined function can be invoked, of course, if there's any defined. The signature of this function must be:
 
 ```vim
 function VORAXAfterNewDbObject(type, object)
