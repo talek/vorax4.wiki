@@ -77,15 +77,18 @@ hg clone https://vim.googlecode.com/hg/ vim
 
 * install [Ruby Development Kit](http://rubyinstaller.org/downloads/). Check the installation instructions [here](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit).
 
-* compile Vim (GUI version). Assume that DevKit was installed in C:\Devkit and Ruby1.9.3 in C:\Ruby193.
+* compile Vim (GUI version). Assume that DevKit was installed in C:\Devkit:
 
 ```text
 cd C:\Temp\vim\src
 c:\Devkit\devkitvars.bat
+```
+If Ruby1.9.3 was installed in C:\Ruby193, the compilation command is:
+```text
 make -f Make_ming.mak gvim.exe RUBY="C:/Ruby193" RUBY_VER=19 RUBY_VER_LONG=1.9.1 DYNAMIC_RUBY=yes FEATURES=HUGE
 ```
 
-If Ruby 2.0 is used then the compilation command is:
+If Ruby 2.0 is used (assuming it was installed in C:\Ruby200) then the compilation command is:
 ```text
 make -f Make_ming.mak gvim.exe RUBY="C:/Ruby200" RUBY_VER=20 RUBY_VER_LONG=2.0.0 DYNAMIC_RUBY=yes FEATURES=HUGE
 ```
