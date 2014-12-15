@@ -104,3 +104,7 @@ The detailed building guide may be found [here](https://github.com/b4winckler/ma
 You may find additional details about installing and working with Vorax on a MacOS environment on this nice [blog post](http://iseetheline.ru/en/vorax/).
 
 **Note**: _thanks to [Pavel Popov](https://github.com/schmooser) for the above remarks on MAC OS._
+
+### Cygwin Notes
+
+For the moment, there's no support for Cygwin in Vorax4.
