@@ -31,11 +31,11 @@ Vorax expects to talk to the target database using Unicode, one reason being rel
 
 Sometimes you need to compile Vim yourself in order to have the right Ruby support embedded into the editor. You may opt for the instructions below:
 
-* get the last Vim sources (you need the Mercurial package):
+* get the last Vim sources (details [here](http://www.vim.org/git.php)):
 
 ```text
 cd /tmp
-hg clone https://vim.googlecode.com/hg/ vim
+git clone https://github.com/vim/vim.git
 ```
 
 * get Ruby 1.9.3 or Ruby 2.0. Usually I use [rvm](https://rvm.io/). Check their site to see how to install it. Then simply choose the ruby version you'd like to use:
@@ -66,11 +66,11 @@ If your Vim was not compiled with ruby support than you should compile it yourse
 
 * download and install the last official [Vim](http://www.vim.org) for Windows
 
-* get last Vim sources (you'll need [Mercurial](http://mercurial.selenic.com/wiki/Download))
+* get last Vim sources (you'll need [Git for Windows](https://git-scm.com/downloads))
 
 ```text
 cd C:\Temp
-hg clone https://vim.googlecode.com/hg/ vim 
+git clone https://github.com/vim/vim.git
 ```
 
 * install [Ruby](http://rubyinstaller.org/) 32bit. It's better to use a destination folder without blanks (e.g. C:/Ruby193). Also, check the "Add Ruby executables to your PATH" option.
