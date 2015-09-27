@@ -17,8 +17,6 @@ VIM was compiled, you may run the following command: ```:ruby puts RUBY_VERSION`
 
 6. Ensure you have ``filetype plugin on`` set in your .vimrc file.
 
-**Note**: _Vorax4 is not compatible with its older brother [Vorax3](https://github.com/talek/vorax3-obsolete), so don't expect those two to work together._
-
 ### Encoding Considerations
 
 Vorax expects to talk to the target database using Unicode, one reason being related to a lot of ruby logic which expects this encoding. So, it is very important to take care of the following settings:
